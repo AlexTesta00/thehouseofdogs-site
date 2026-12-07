@@ -13,10 +13,10 @@
 declare(strict_types=1);
 
 return [
-    'bank_account_holder' => 'THE HOUSE OF DOG DI G.F.',
-    'bank_iban'           => 'LT35 3250 0558 4990 2257',
-    'bank_bic'            => 'REVOLT21',
-    'bank_name'           => 'Revolut',
+    'bank_account_holder' => 'Giuseppe Falcicchio',
+    'bank_iban'           => 'IT89 W036 4601 6005 2626 9874 251',
+    'bank_bic'            => 'NTSBITM1XXX',
+    'bank_name'           => 'N26',
 
     'bank_extra_accounts' => [
         [
